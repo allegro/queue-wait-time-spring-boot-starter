@@ -3,7 +3,7 @@ kotlin = "2.4.0"
 spring-boot = "4.2.0"
 
 # plugins
-axion-release-plugin = "1.21.4"
+axion-release-plugin = "1.21.5"
 nexus-publish-plugin = "2.0.0"
 
 [libraries]
