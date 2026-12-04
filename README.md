@@ -148,7 +148,7 @@ and connection setup - not just queue wait time.
 
 By default, Spring Boot applications using Reactor Netty for both the server
 and WebClient share event-loop resources.
-This works best when the server and client use separate thread pools.
+This metric works better when the server and client use separate thread pools.
 
 Only delays occurring after exchange subscription are measured.
 Time spent waiting before subscription is not included.
