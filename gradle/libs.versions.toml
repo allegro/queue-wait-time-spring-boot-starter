@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.4.0"
-spring-boot = "4.2.0"
+spring-boot = "4.2.1"
 
 # plugins
 axion-release-plugin = "1.21.4"
